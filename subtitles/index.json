@@ -1,0 +1,699 @@
+[
+  {
+    "edition": "main",
+    "kind": "soundEffect",
+    "id": 8365,
+    "track": "se_8365.wav",
+    "file": "subtitles/main/soundEffect/se_8365.zh-Hans.srt",
+    "cues": 1
+  },
+  {
+    "edition": "main",
+    "kind": "soundEffect",
+    "id": 9673,
+    "track": "se_9673.ogg",
+    "file": "subtitles/main/soundEffect/se_9673.zh-Hans.srt",
+    "cues": 9
+  },
+  {
+    "edition": "main",
+    "kind": "soundEffect",
+    "id": 9763,
+    "track": "se_9763.ogg",
+    "file": "subtitles/main/soundEffect/se_9763.zh-Hans.srt",
+    "cues": 10
+  },
+  {
+    "edition": "main",
+    "kind": "soundEffect",
+    "id": 9764,
+    "track": "se_9764.ogg",
+    "file": "subtitles/main/soundEffect/se_9764.zh-Hans.srt",
+    "cues": 14
+  },
+  {
+    "edition": "main",
+    "kind": "soundEffect",
+    "id": 9771,
+    "track": "se_9771.ogg",
+    "file": "subtitles/main/soundEffect/se_9771.zh-Hans.srt",
+    "cues": 2
+  },
+  {
+    "edition": "main",
+    "kind": "soundEffect",
+    "id": 9777,
+    "track": "se_9777.ogg",
+    "file": "subtitles/main/soundEffect/se_9777.zh-Hans.srt",
+    "cues": 3
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 1008,
+    "id": 166,
+    "track": "1008_0166_11.ogg",
+    "file": "subtitles/main/voice/1008_0166_11.zh-Hans.srt",
+    "cues": 1
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 1008,
+    "id": 167,
+    "track": "1008_0167_10.ogg",
+    "file": "subtitles/main/voice/1008_0167_10.zh-Hans.srt",
+    "cues": 1
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 1008,
+    "id": 168,
+    "track": "1008_0168_98.ogg",
+    "file": "subtitles/main/voice/1008_0168_98.zh-Hans.srt",
+    "cues": 1
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 1008,
+    "id": 169,
+    "track": "1008_0169_19.ogg",
+    "file": "subtitles/main/voice/1008_0169_19.zh-Hans.srt",
+    "cues": 1
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 1008,
+    "id": 170,
+    "track": "1008_0170_98.ogg",
+    "file": "subtitles/main/voice/1008_0170_98.zh-Hans.srt",
+    "cues": 1
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 1008,
+    "id": 171,
+    "track": "1008_0171_15.ogg",
+    "file": "subtitles/main/voice/1008_0171_15.zh-Hans.srt",
+    "cues": 1
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 1008,
+    "id": 172,
+    "track": "1008_0172_14.ogg",
+    "file": "subtitles/main/voice/1008_0172_14.zh-Hans.srt",
+    "cues": 1
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 1008,
+    "id": 173,
+    "track": "1008_0173_15.ogg",
+    "file": "subtitles/main/voice/1008_0173_15.zh-Hans.srt",
+    "cues": 1
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 1008,
+    "id": 182,
+    "track": "1008_0182_11.ogg",
+    "file": "subtitles/main/voice/1008_0182_11.zh-Hans.srt",
+    "cues": 1
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 1008,
+    "id": 183,
+    "track": "1008_0183_10.ogg",
+    "file": "subtitles/main/voice/1008_0183_10.zh-Hans.srt",
+    "cues": 1
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 1008,
+    "id": 184,
+    "track": "1008_0184_11.ogg",
+    "file": "subtitles/main/voice/1008_0184_11.zh-Hans.srt",
+    "cues": 1
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 1008,
+    "id": 185,
+    "track": "1008_0185_10.ogg",
+    "file": "subtitles/main/voice/1008_0185_10.zh-Hans.srt",
+    "cues": 1
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 1008,
+    "id": 186,
+    "track": "1008_0186_11.ogg",
+    "file": "subtitles/main/voice/1008_0186_11.zh-Hans.srt",
+    "cues": 1
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 2001,
+    "id": 8000,
+    "track": "2001_8000_98.ogg",
+    "file": "subtitles/main/voice/2001_8000_98.zh-Hans.srt",
+    "cues": 8
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 2001,
+    "id": 8001,
+    "track": "2001_8001_98.ogg",
+    "file": "subtitles/main/voice/2001_8001_98.zh-Hans.srt",
+    "cues": 11
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 2002,
+    "id": 8001,
+    "track": "2002_8001_98.ogg",
+    "file": "subtitles/main/voice/2002_8001_98.zh-Hans.srt",
+    "cues": 15
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 2003,
+    "id": 8000,
+    "track": "2003_8000_02.ogg",
+    "file": "subtitles/main/voice/2003_8000_02.zh-Hans.srt",
+    "cues": 6
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 2010,
+    "id": 8000,
+    "track": "2010_8000_98.ogg",
+    "file": "subtitles/main/voice/2010_8000_98.zh-Hans.srt",
+    "cues": 17
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 2010,
+    "id": 90,
+    "track": "2010_0090_98.ogg",
+    "file": "subtitles/main/voice/2010_0090_98.zh-Hans.srt",
+    "cues": 1
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 2019,
+    "id": 9001,
+    "track": "2019_9001_99.ogg",
+    "file": "subtitles/main/voice/2019_9001_99.zh-Hans.srt",
+    "cues": 3
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 2021,
+    "id": 9000,
+    "track": "2021_9000_98.ogg",
+    "file": "subtitles/main/voice/2021_9000_98.zh-Hans.srt",
+    "cues": 2
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 2026,
+    "id": 8000,
+    "track": "2026_8000_98.ogg",
+    "file": "subtitles/main/voice/2026_8000_98.zh-Hans.srt",
+    "cues": 22
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 2033,
+    "id": 8000,
+    "track": "2033_8000_01.ogg",
+    "file": "subtitles/main/voice/2033_8000_01.zh-Hans.srt",
+    "cues": 11
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 2311,
+    "id": 9000,
+    "track": "2311_9000_99.ogg",
+    "file": "subtitles/main/voice/2311_9000_99.zh-Hans.srt",
+    "cues": 5
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 2404,
+    "id": 8000,
+    "track": "2404_8000_98.ogg",
+    "file": "subtitles/main/voice/2404_8000_98.zh-Hans.srt",
+    "cues": 22
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 2406,
+    "id": 8000,
+    "track": "2406_8000_99.ogg",
+    "file": "subtitles/main/voice/2406_8000_99.zh-Hans.srt",
+    "cues": 7
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 2409,
+    "id": 8000,
+    "track": "2409_8000_98.ogg",
+    "file": "subtitles/main/voice/2409_8000_98.zh-Hans.srt",
+    "cues": 11
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 2411,
+    "id": 8001,
+    "track": "2411_8001_98.ogg",
+    "file": "subtitles/main/voice/2411_8001_98.zh-Hans.srt",
+    "cues": 6
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 2516,
+    "id": 9005,
+    "track": "2516_9005_99.ogg",
+    "file": "subtitles/main/voice/2516_9005_99.zh-Hans.srt",
+    "cues": 3
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 3001,
+    "id": 8000,
+    "track": "3001_8000_99.ogg",
+    "file": "subtitles/main/voice/3001_8000_99.zh-Hans.srt",
+    "cues": 21
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 3006,
+    "id": 8000,
+    "track": "3006_8000_98.ogg",
+    "file": "subtitles/main/voice/3006_8000_98.zh-Hans.srt",
+    "cues": 8
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 3006,
+    "id": 8001,
+    "track": "3006_8001_98.ogg",
+    "file": "subtitles/main/voice/3006_8001_98.zh-Hans.srt",
+    "cues": 4
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 3110,
+    "id": 8000,
+    "track": "3110_8000_98.ogg",
+    "file": "subtitles/main/voice/3110_8000_98.zh-Hans.srt",
+    "cues": 5
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 3110,
+    "id": 9002,
+    "track": "3110_9002_98.ogg",
+    "file": "subtitles/main/voice/3110_9002_98.zh-Hans.srt",
+    "cues": 2
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 3111,
+    "id": 8000,
+    "track": "3111_8000_19.ogg",
+    "file": "subtitles/main/voice/3111_8000_19.zh-Hans.srt",
+    "cues": 16
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 9500,
+    "id": 0,
+    "track": "9500_0000_01.ogg",
+    "file": "subtitles/main/voice/9500_0000_01.zh-Hans.srt",
+    "cues": 14
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 9500,
+    "id": 1,
+    "track": "9500_0001_02.ogg",
+    "file": "subtitles/main/voice/9500_0001_02.zh-Hans.srt",
+    "cues": 10
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 9500,
+    "id": 2,
+    "track": "9500_0002_03.ogg",
+    "file": "subtitles/main/voice/9500_0002_03.zh-Hans.srt",
+    "cues": 8
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 9500,
+    "id": 3,
+    "track": "9500_0003_04.ogg",
+    "file": "subtitles/main/voice/9500_0003_04.zh-Hans.srt",
+    "cues": 12
+  },
+  {
+    "edition": "main",
+    "kind": "voice",
+    "scene": 9500,
+    "id": 4,
+    "track": "9500_0004_05.ogg",
+    "file": "subtitles/main/voice/9500_0004_05.zh-Hans.srt",
+    "cues": 13
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 80,
+    "chapter": 0,
+    "track": "bgm_080_a.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_080_a.zh-Hans.srt",
+    "cues": 19
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 80,
+    "chapter": 1,
+    "track": "bgm_080_b.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_080_b.zh-Hans.srt",
+    "cues": 45
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 80,
+    "chapter": 2,
+    "track": "bgm_080_c.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_080_c.zh-Hans.srt",
+    "cues": 80
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 80,
+    "chapter": 3,
+    "track": "bgm_080_d.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_080_d.zh-Hans.srt",
+    "cues": 92
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 80,
+    "chapter": 4,
+    "track": "bgm_080_e.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_080_e.zh-Hans.srt",
+    "cues": 225
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 80,
+    "chapter": 5,
+    "track": "bgm_080_f.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_080_f.zh-Hans.srt",
+    "cues": 103
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 80,
+    "chapter": 6,
+    "track": "bgm_080_g.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_080_g.zh-Hans.srt",
+    "cues": 18
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 81,
+    "chapter": 0,
+    "track": "bgm_081_a.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_081_a.zh-Hans.srt",
+    "cues": 6
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 81,
+    "chapter": 1,
+    "track": "bgm_081_b.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_081_b.zh-Hans.srt",
+    "cues": 109
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 81,
+    "chapter": 2,
+    "track": "bgm_081_c.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_081_c.zh-Hans.srt",
+    "cues": 114
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 81,
+    "chapter": 3,
+    "track": "bgm_081_d.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_081_d.zh-Hans.srt",
+    "cues": 193
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 81,
+    "chapter": 4,
+    "track": "bgm_081_e.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_081_e.zh-Hans.srt",
+    "cues": 89
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 82,
+    "chapter": 0,
+    "track": "bgm_082_a.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_082_a.zh-Hans.srt",
+    "cues": 35
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 82,
+    "chapter": 1,
+    "track": "bgm_082_b.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_082_b.zh-Hans.srt",
+    "cues": 32
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 82,
+    "chapter": 2,
+    "track": "bgm_082_c.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_082_c.zh-Hans.srt",
+    "cues": 164
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 82,
+    "chapter": 3,
+    "track": "bgm_082_d.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_082_d.zh-Hans.srt",
+    "cues": 119
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 83,
+    "chapter": 0,
+    "track": "bgm_083.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_083.zh-Hans.srt",
+    "cues": 260
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 84,
+    "chapter": 0,
+    "track": "bgm_084_a.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_084_a.zh-Hans.srt",
+    "cues": 232
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 85,
+    "chapter": 0,
+    "track": "bgm_085_a.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_085_a.zh-Hans.srt",
+    "cues": 44
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 85,
+    "chapter": 1,
+    "track": "bgm_085_b.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_085_b.zh-Hans.srt",
+    "cues": 54
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 85,
+    "chapter": 2,
+    "track": "bgm_085_c.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_085_c.zh-Hans.srt",
+    "cues": 47
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 85,
+    "chapter": 3,
+    "track": "bgm_085_d.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_085_d.zh-Hans.srt",
+    "cues": 39
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 85,
+    "chapter": 4,
+    "track": "bgm_085_e.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_085_e.zh-Hans.srt",
+    "cues": 45
+  },
+  {
+    "edition": "special",
+    "kind": "voiceDrama",
+    "id": 84,
+    "chapter": 1,
+    "track": "bgm_084_b.ogg",
+    "file": "subtitles/special/voiceDrama/bgm_084_b.zh-Hans.srt",
+    "cues": 84
+  },
+  {
+    "edition": "special",
+    "kind": "song",
+    "id": 80,
+    "chapter": 2,
+    "track": "bgm_080_c.ogg",
+    "file": "subtitles/special/song/bgm_080_c.zh-Hans.srt",
+    "cues": 7
+  },
+  {
+    "edition": "special",
+    "kind": "song",
+    "id": 80,
+    "chapter": 3,
+    "track": "bgm_080_d.ogg",
+    "file": "subtitles/special/song/bgm_080_d.zh-Hans.srt",
+    "cues": 2
+  },
+  {
+    "edition": "special",
+    "kind": "song",
+    "id": 80,
+    "chapter": 4,
+    "track": "bgm_080_e.ogg",
+    "file": "subtitles/special/song/bgm_080_e.zh-Hans.srt",
+    "cues": 4
+  },
+  {
+    "edition": "special",
+    "kind": "song",
+    "id": 80,
+    "chapter": 6,
+    "track": "bgm_080_g.ogg",
+    "file": "subtitles/special/song/bgm_080_g.zh-Hans.srt",
+    "cues": 10
+  },
+  {
+    "edition": "special",
+    "kind": "song",
+    "id": 81,
+    "chapter": 2,
+    "track": "bgm_081_c.ogg",
+    "file": "subtitles/special/song/bgm_081_c.zh-Hans.srt",
+    "cues": 24
+  },
+  {
+    "edition": "main",
+    "kind": "movie",
+    "track": "mv010",
+    "file": "subtitles/main/movie/mv010.zh-Hans.srt",
+    "cues": 8
+  },
+  {
+    "edition": "main",
+    "kind": "movie",
+    "track": "mv011",
+    "file": "subtitles/main/movie/mv011.zh-Hans.srt",
+    "cues": 8
+  },
+  {
+    "edition": "main",
+    "kind": "movie",
+    "track": "mv070",
+    "file": "subtitles/main/movie/mv070.zh-Hans.srt",
+    "cues": 8
+  },
+  {
+    "edition": "main",
+    "kind": "movie",
+    "track": "mv071",
+    "file": "subtitles/main/movie/mv071.zh-Hans.srt",
+    "cues": 8
+  }
+]

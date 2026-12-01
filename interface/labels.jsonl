@@ -1,0 +1,163 @@
+{"location":"menu-main/row/0","zh":"开始游戏"}
+{"location":"menu-main/row/1","zh":"读取存档"}
+{"location":"menu-main/row/2","zh":"系统设置"}
+{"location":"menu-main/row/3","zh":"鉴赏模式"}
+{"location":"menu-main/row/4","zh":"结束游戏"}
+{"location":"chapter-main/0","zh":"序章"}
+{"location":"chapter-main/1","zh":"终章"}
+{"location":"chapter-main/2","zh":"尾声"}
+{"location":"menu-main/row/8","zh":"返回"}
+{"location":"menu-main/row/9","zh":"电子小说"}
+{"location":"menu-main/row/10","zh":"CG鉴赏"}
+{"location":"menu-main/row/11","zh":"场景回放"}
+{"location":"menu-main/row/12","zh":"音乐鉴赏"}
+{"location":"menu-main/row/13","zh":"声优留言"}
+{"location":"menu-main/row/14","zh":"从雪融到雪再落"}
+{"location":"menu-main/row/15","zh":"忘了歌唱的偶像"}
+{"location":"menu-mini/row/0","zh":"开始游戏"}
+{"location":"menu-mini/row/1","zh":"读取存档"}
+{"location":"menu-mini/row/2","zh":"系统设置"}
+{"location":"menu-mini/row/3","zh":"鉴赏模式"}
+{"location":"menu-mini/row/4","zh":"结束游戏"}
+{"location":"chapter-mini/0","zh":"序章"}
+{"location":"chapter-mini/1","zh":"终章"}
+{"location":"chapter-mini/2","zh":"尾声"}
+{"location":"menu-mini/row/8","zh":"返回"}
+{"location":"menu-mini/row/9","zh":"电子小说"}
+{"location":"menu-mini/row/10","zh":"CG鉴赏"}
+{"location":"menu-mini/row/11","zh":"场景回放"}
+{"location":"menu-mini/row/12","zh":"音乐鉴赏"}
+{"location":"menu-mini/row/13","zh":"声优留言"}
+{"location":"menu-mini/row/14","zh":"从雪融到雪再落"}
+{"location":"menu-mini/row/15","zh":"忘了歌唱的偶像"}
+{"location":"menu-mini/row/16","zh":"和纱篇 · 重归幸福之路"}
+{"location":"menu-mini/row/17","zh":"雪菜篇 · 走向幸福之路"}
+{"location":"menu-special/row/0","zh":"短篇后日谈"}
+{"location":"menu-special/row/1","zh":"电子小说"}
+{"location":"menu-special/row/2","zh":"广播剧"}
+{"location":"menu-special/row/3","zh":"特别篇"}
+{"location":"menu-special/row/4","zh":"和纱篇 · 重归幸福之路"}
+{"location":"menu-special/row/5","zh":"雪菜篇 · 走向幸福之路"}
+{"location":"menu-special/row/6","zh":"他的神明，那家伙的救世主"}
+{"location":"menu-special/row/7","zh":"从雪融到雪再落"}
+{"location":"menu-special/row/8","zh":"学园祭之后：雪菜的三十分钟"}
+{"location":"menu-special/row/9","zh":"Twinkle Snow ～一场梦～"}
+{"location":"menu-special/row/10","zh":"忘了歌唱的偶像"}
+{"location":"menu-special/row/11","zh":"雪菜公主的苦难与大臣的诡计"}
+{"location":"menu-special/row/12","zh":"台风过后，小春日暖"}
+{"location":"menu-special/row/13","zh":"已经不是白色相簿的季节了"}
+{"location":"menu-special/row/14","zh":"学园祭前：两个人的二十四小时"}
+{"location":"menu-special/row/15","zh":"学园祭当天：台下的故事"}
+{"location":"menu-special/row/16","zh":"两天一夜的凯旋"}
+{"location":"menu-special/row/17","zh":"重逢与赎罪的新年"}
+{"location":"menu-special/row/18","zh":"2016年的最后一天"}
+{"location":"menu-special/row/19","zh":"幸福的一天：床上的故事"}
+{"location":"menu-special/row/20","zh":"致与我不共戴天的你"}
+{"location":"menu-special/row/21","zh":"读取存档"}
+{"location":"menu-special/row/22","zh":"系统设置"}
+{"location":"menu-special/row/23","zh":"返回"}
+{"location":"menu-special/row/24","zh":"退出游戏"}
+{"location":"menu-special/row/25","zh":"传达不到的爱恋，传到了"}
+{"location":"TitleMenu/AdditionalContents","zh":"特典内容"}
+{"location":"footer/row/0","zh":"主菜单"}
+{"location":"footer/row/1","zh":"章节选择"}
+{"location":"footer/row/2","zh":"鉴赏模式"}
+{"location":"footer/row/3","zh":"电子小说"}
+{"location":"sys_00032/caption","zh":"文本回顾"}
+{"location":"sys_01000/caption","zh":"存档"}
+{"location":"sys_02000/caption","zh":"读档"}
+{"location":"sys_03000/caption","zh":"系统设置"}
+{"location":"sys_04000/caption","zh":"音乐鉴赏"}
+{"location":"sys_05000/caption","zh":"鉴赏"}
+{"location":"sys_06000/caption","zh":"场景回放"}
+{"location":"sys_07000/caption","zh":"声优留言"}
+{"location":"sys_04101+sys_00300/row/0","zh":"传达不到的爱恋 (introductory chapter Opening Theme)"}
+{"location":"sys_04101+sys_00300/row/1","zh":"冬日的行道树"}
+{"location":"sys_04101+sys_00300/row/3","zh":"灯火璀璨的小镇"}
+{"location":"sys_04101+sys_00300/row/4","zh":"似曾相识的风景"}
+{"location":"sys_04101+sys_00300/row/7","zh":"静静流淌的时光"}
+{"location":"sys_04101+sys_00300/row/8","zh":"说不出口的心意"}
+{"location":"sys_04101+sys_00300/row/9","zh":"像那时一样"}
+{"location":"sys_04101+sys_00300/row/10","zh":"寂静的冬夜"}
+{"location":"sys_04101+sys_00300/row/11","zh":"一心一意"}
+{"location":"sys_04101+sys_00300/row/12","zh":"冰刃"}
+{"location":"sys_04101+sys_00300/row/13","zh":"真实的谎言"}
+{"location":"sys_04101+sys_00300/row/15","zh":"平安夜"}
+{"location":"sys_04101+sys_00300/row/16","zh":"美丽而易逝的事物"}
+{"location":"sys_04101+sys_00300/row/21","zh":"深爱"}
+{"location":"sys_04101+sys_00300/row/24","zh":"传达不到的爱恋 Live at Campus Fes"}
+{"location":"sys_04101+sys_00300/row/25","zh":"After All ～写下的心意～ instrumental"}
+{"location":"sys_04101+sys_00300/row/26","zh":"After All ～写下的心意～"}
+{"location":"sys_04101+sys_00300/row/30","zh":"传达不到的爱恋 (Full Version)"}
+{"location":"sys_04101+sys_00300/row/31","zh":"幸福的记忆"}
+{"location":"sys_04101+sys_00300/row/33","zh":"倾诉"}
+{"location":"sys_04101+sys_00300/row/35","zh":"烛光"}
+{"location":"sys_04101+sys_00300/row/38","zh":"最后留下的东西"}
+{"location":"sys_04101+sys_00300/row/39","zh":"交融的心"}
+{"location":"sys_04101+sys_00300/row/40","zh":"哪怕有人受伤"}
+{"location":"sys_04101+sys_00300/row/41","zh":"传达不到的爱恋 Valentine Live"}
+{"location":"sys_04101+sys_00300/row/42","zh":"传达不到的爱恋 song by Chiaki"}
+{"location":"sys_04101+sys_00300/row/43","zh":"温柔的谎言 instrumental"}
+{"location":"sys_04101+sys_00300/row/44","zh":"温柔的谎言 Piano"}
+{"location":"sys_04101+sys_00300/row/45","zh":"温柔的谎言"}
+{"location":"sys_04101+sys_00300/row/46","zh":"爱你的心 instrumental"}
+{"location":"sys_04101+sys_00300/row/47","zh":"爱你的心 Music Box"}
+{"location":"sys_04101+sys_00300/row/48","zh":"爱你的心"}
+{"location":"sys_04101+sys_00300/row/49","zh":"传达不到的爱恋 (coda Opening Theme)"}
+{"location":"sys_04101+sys_00300/row/51","zh":"想要思念你"}
+{"location":"sys_04101+sys_00300/row/52","zh":"POWDER SNOW（自弹自唱）"}
+{"location":"sys_04101+sys_00300/row/53","zh":"幸福的记忆 Piano"}
+{"location":"sys_04101+sys_00300/row/54","zh":"时间的魔法 instrumental"}
+{"location":"sys_04101+sys_00300/row/55","zh":"时间的魔法 Piano"}
+{"location":"sys_04101+sys_00300/row/56","zh":"时间的魔法"}
+{"location":"sys_04101+sys_00300/row/57","zh":"我的心一直在你身边 instrumental"}
+{"location":"sys_04101+sys_00300/row/58","zh":"我的心一直在你身边 Piano"}
+{"location":"sys_04101+sys_00300/row/59","zh":"我的心一直在你身边"}
+{"location":"sys_04031/credit-template-row/0","zh":"作词 须谷尚子  作曲 石川真也  编曲 松冈纯也  演唱 上原玲奈"}
+{"location":"sys_04031/credit-template-row/1","zh":"作曲 衣笠道雄  编曲 衣笠道雄"}
+{"location":"sys_04031/credit-template-row/2","zh":"作曲 松冈纯也  编曲 松冈纯也"}
+{"location":"sys_04031/credit-template-row/5","zh":"作曲 中上和英  编曲 中上和英"}
+{"location":"sys_04031/credit-template-row/9","zh":"作曲 石川真也  编曲 松冈纯也"}
+{"location":"sys_04031/credit-template-row/14","zh":"作曲 石川真也  编曲 衣笠道雄"}
+{"location":"sys_04031/credit-template-row/18","zh":"作曲 下川直哉  编曲 松冈纯也"}
+{"location":"sys_04031/credit-template-row/21","zh":"作词 水树奈奈  作曲 上松范康 (Elements Garden)  编曲 松冈纯也  演唱 小木曾雪菜"}
+{"location":"sys_04031/credit-template-row/22","zh":"作词 森川由绮  作曲 石川真也  编曲 冬马和纱、饭塚武也  演唱 小木曾雪菜"}
+{"location":"sys_04031/credit-template-row/23","zh":"作词 须谷尚子  作曲 中上和英  编曲 冬马和纱、饭塚武也  演唱 小木曾雪菜"}
+{"location":"sys_04031/credit-template-row/24","zh":"作词 北原春希  作曲 冬马和纱  编曲 冬马和纱  演唱 小木曾雪菜"}
+{"location":"sys_04031/credit-template-row/26","zh":"作词 未海  作曲 石川真也  编曲 衣笠道雄  演唱 上原玲奈"}
+{"location":"sys_04031/credit-template-row/27","zh":"作曲 松冈纯也  编曲 衣笠道雄"}
+{"location":"sys_04031/credit-template-row/29","zh":"作词 须谷尚子  作曲 松冈纯也  编曲 衣笠道雄  演唱 津田朱里"}
+{"location":"sys_04031/credit-template-row/31","zh":"作词 须谷尚子  作曲 石川真也  编曲 衣笠道雄  演唱 上原玲奈"}
+{"location":"sys_04031/credit-template-row/34","zh":"作曲 石川真也  编曲 石川真也"}
+{"location":"sys_04031/credit-template-row/41","zh":"作词 北原春希  作曲 冬马和纱  编曲 北原春希  演唱 小木曾雪菜"}
+{"location":"sys_04031/credit-template-row/42","zh":"作词 北原春希  作曲 冬马和纱  编曲 冬马和纱  演唱 和泉千晶"}
+{"location":"sys_04031/credit-template-row/45","zh":"作词 须谷尚子  作曲 松冈纯也  编曲 松冈纯也  演唱 上原玲奈"}
+{"location":"sys_04031/credit-template-row/48","zh":"作词 须谷尚子  作曲 衣笠道雄  编曲 衣笠道雄  演唱 津田朱里"}
+{"location":"sys_04031/credit-template-row/50","zh":"作词 须谷尚子  作曲 M.I.S.N.  编曲 松冈纯也  演唱 小木曾雪菜"}
+{"location":"sys_04031/credit-template-row/51","zh":"作词 须谷尚子  作曲 石川真也  编曲 松冈纯也  演唱 小木曾雪菜"}
+{"location":"sys_04031/credit-template-row/52","zh":"作词 须谷尚子  作曲 下川直哉  编曲 小木曾雪菜  演唱 小木曾雪菜"}
+{"location":"sys_04031/credit-template-row/54","zh":"作曲 下川直哉  编曲 衣笠道雄"}
+{"location":"sys_04031/credit-template-row/59","zh":"作词 须谷尚子  作曲 下川直哉  编曲 衣笠道雄  演唱 津田朱里"}
+{"location":"sys_04031/credit-template-row/62","zh":"作词 下川直哉、须谷尚子  作曲 下川直哉  编曲 衣笠道雄  演唱 上原玲奈"}
+{"location":"sys_04030/caption","zh":"当前曲目信息"}
+{"location":"sys_09100/caption","zh":"返回"}
+{"location":"sys_01016/row/6","zh":"从雪融到雪再落　序章"}
+{"location":"sys_01016/row/7","zh":"从雪融到雪再落　第一章"}
+{"location":"sys_01016/row/8","zh":"从雪融到雪再落　第二章"}
+{"location":"sys_01016/row/9","zh":"从雪融到雪再落　第三章"}
+{"location":"sys_01016/row/10","zh":"从雪融到雪再落　终章"}
+{"location":"sys_01016/row/11","zh":"忘了歌唱的偶像　序章"}
+{"location":"sys_01016/row/12","zh":"忘了歌唱的偶像　第一章"}
+{"location":"sys_01016/row/13","zh":"忘了歌唱的偶像　第二章"}
+{"location":"sys_01016/row/14","zh":"忘了歌唱的偶像　第三章"}
+{"location":"sys_01016/row/15","zh":"忘了歌唱的偶像　终章"}
+{"location":"AdvMain/SaveButton/tooltip","zh":"存档 · 选择存档位置"}
+{"location":"AdvMain/LoadButton/tooltip","zh":"读档 · 读取已有存档"}
+{"location":"AdvMain/OptionButton/tooltip","zh":"系统设置"}
+{"location":"AdvMain/BackLogButton/tooltip","zh":"文本回顾 · 查看之前的对白"}
+{"location":"AdvMain/AutoButton/tooltip","zh":"开启或关闭自动播放"}
+{"location":"AdvMain/SkipButton/tooltip","zh":"开启或关闭快进"}
+{"location":"AdvMain/OffButton/tooltip","zh":"隐藏对话框"}
+{"location":"mv000.ass/event/5/0:00:11.50-0:00:15.50","zh":"澄空学园"}
+{"location":"mv000.ass/event/6/0:00:11.50-0:00:15.50","zh":"澄空学园"}
+{"location":"mv000.ass/event/7/0:00:11.50-0:00:15.50","zh":"CK-GAL中文化小组"}
